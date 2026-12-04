@@ -236,7 +236,7 @@
       var html;
       if (phoneState.app === null) {
         html = '<div class="vibe-view vibe-home">' + statusBar(false) +
-          '<div class="vibe-widget"><b>Vibe Coding</b><span>' + projects.length + ' 個作品，每個都真的用過</span></div>' +
+          '<div class="vibe-widget"><b>Vibe Coding</b><span>' + projects.length + ' 個作品，都是從真實需求出發</span></div>' +
           '<div class="vibe-icons">' + projects.map(function (p, i) {
             return '<button type="button" class="vibe-icon" data-app="' + i + '">' +
               '<span class="vibe-icon-img" style="' + iconStyle(p) + '" aria-hidden="true">' + esc(p.icon || '✨') + '</span>' +
@@ -267,7 +267,7 @@
       var html;
       if (phoneState.app === null) {
         html = '<p class="vibe-panel-kicker">手機模式</p><h2 class="vibe-panel-title">點一個 App 打開看看</h2>' +
-          '<p>每個 App 都是一個真的拿來用過的作品。打開它，可以看到各個功能的畫面和介紹。想依類型篩選、看技術標籤，可以切換到「列表模式」。</p>' +
+          '<p>每個 App 都是為了解決一個真實需求而做的作品。打開它，可以看到各個功能的畫面和介紹。想依類型篩選、看技術標籤，可以切換到「列表模式」。</p>' +
           '<div class="vibe-panel-apps">' + projects.map(function (p, i) {
             return '<button type="button" data-app="' + i + '"><span style="' + iconStyle(p) + '">' + esc(p.icon || '✨') + '</span>' + esc(p.title) + '</button>';
           }).join('') + '</div>';
